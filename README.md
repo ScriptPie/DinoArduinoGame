@@ -32,6 +32,12 @@ In electrical schematic include *breadboard*, *many wires*, *pushbutton*, *ardui
     </td>
   </tr>
 </table>
+___
+
+## :cactus: Cactus Generation
+
+Cactus generation based on the one vector where has x and y the cactus. These values help to created cactus on current position.
+When x positon *lower than 0* cactus respawned on the current **plusedCount**. This value will random number between *200 and 700*.
 
 ```c++
 int cactusPos[1][2] = {{100, 100}};
