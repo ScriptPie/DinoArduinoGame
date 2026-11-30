@@ -1,32 +1,50 @@
-# AirHockey
+# Google Dino on arduino
 
 ## :pencil2: Description
 
-The ***airhockey*** is a game where you should play with programmed bot.
-This game was written on C# with used the engine [Unity]("https://unity.com").
-Platform of the unity project is **WebGL** and the version of unity is ***2021***.
-The main topic of this game is made a goal to the enemy bot.
+This arduino project is **electical schematic** and **script** was written on C++.
+It is just funny game: classical google-dino.
+In this project used libraries: *Adatafruit_GFX*, *Adafruit_ST7735* and *SPI*.
 
 ___
 
-## :robot: Bot Working
+## :bulb: Electrical Schematic
 
-This algorithm of robot based on two main rules:
-+ **Attack** - when puck locate on bot's part of field and the distance is **(>= 4.5f)**.
-+ **Protection** - when puck locate on player's part of field or the distance is **(< 4.5f)**.
+In electrical schematic include *breadboard*, *many wires*, *pushbutton*, *arduino uno* and *TFT LCD display*. 
+```c++
+int cactusPos[1][2] = {{100, 100}};
+int speed = 12;
+int countRun = 0;
+int plusedCount = 350;
 
-The bot give the information of distance with player and him. And based on that had the rule of attack or protection.
-```csharp
-if (Vector2.Distance(transform.position, targetPosition) > 0.1f)
+void update_cactuses()
 {
-	Vector2 newPos = Vector2.MoveTowards(transform.position, targetPosition, speed * Time.deltaTime);
-	rb.MovePosition(newPos);
+  for(int i = 0; i < 1; i++)
+  {
+    if(cactusPos[i][0] >= 0)
+    {
+      cactusPos[i][0] -= speed;
+    }
+    else
+    {
+      plusedCount = random(200, 700);
+      cactusPos[i][0] += plusedCount;
+    }
+  }
 }
-if (Mathf.Abs(puck.transform.position.x-myGoalls.transform.position.x) < 4.5f || puck.transform.position.x < 0)
-{
-	speed = 6f;
-	float distanceFromGoalls = 1.5f;
 
-	targetPosition = new Vector2(myGoalls.transform.position.x - distanceFromGoalls, puck.transform.position.y);
+void draw_cactus(int x, int y)
+{
+  y -= 10 * 2;
+  for(int i = 0; i < 10; i++)
+  {
+    for(int j = 0; j < 7; j++)
+    {
+      if(cactus[i][j] == '+')
+      {
+        tft.drawRect(j * 2 + x, i * 2 + y, 2, 2, ST7735_WHITE);
+      }
+    }
+  }
 }
 ```
