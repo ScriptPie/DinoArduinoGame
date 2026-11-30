@@ -25,10 +25,10 @@ In electrical schematic include *breadboard*, *many wires*, *pushbutton*, *ardui
   </tr>
   <tr>
     <td>
-      <img src="images/electrical_schematic.jpg" width="400">
+      <img src="images/electrical_schematic.jpg" height="600">
     </td>
     <td>
-      <img src="images/real_electrical_schematic.jpg" width="400">
+      <img src="images/real_electrical_schematic.jpg" height="600">
     </td>
   </tr>
 </table>
