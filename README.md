@@ -12,16 +12,26 @@ ___
 
 In electrical schematic include *breadboard*, *many wires*, *pushbutton*, *arduino uno* and *TFT LCD display*. 
 
-<p align="center">
-  <img src="images/electrical_schematic.jpg" width="350">
-  <br>
-  <em>The electrical schematic on wokwi.com</em>
-</p>
-<p align="center">
-  <img src="images/real_electrical_schematic.jpg" height="700">
-  <br>
-  <em>Real electrical schematic</em>
-</p>
+<h3 align="center">Electrical Schematics</h3>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <strong>Wokwi Simulation</strong>
+    </td>
+    <td align="center">
+      <strong>Real Circuit</strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="images/electrical_schematic.jpg" width="400">
+    </td>
+    <td>
+      <img src="images/real_electrical_schematic.jpg" width="400">
+    </td>
+  </tr>
+</table>
 
 ```c++
 int cactusPos[1][2] = {{100, 100}};
