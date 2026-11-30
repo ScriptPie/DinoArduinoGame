@@ -55,7 +55,6 @@ void draw_dino(int x, int y)
     {
       if(dino[i][j] == '+')
       {
-        //tft.drawPixel(j * 2 + x, i * 2 + y, ST77XX_BLACK);
         tft.drawRect(j * 2 + x, i * 2 + y, 2, 2, ST7735_WHITE);
       }
     }
