@@ -13,9 +13,9 @@ ___
 In electrical schematic include *breadboard*, *many wires*, *pushbutton*, *arduino uno* and *TFT LCD display*. 
 
 <p align="center">
-  <img src="images/electrical_schematic.jpg" width="500">
+  <img src="images/electrical_schematic.jpg" width="150">
   <br>
-  <em>My first Arduino project</em>
+  <em>The electrical schematic on wokwi.com</em>
 </p>
 
 ```c++
