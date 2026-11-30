@@ -11,6 +11,13 @@ ___
 ## :bulb: Electrical Schematic
 
 In electrical schematic include *breadboard*, *many wires*, *pushbutton*, *arduino uno* and *TFT LCD display*. 
+
+<p align="center">
+  <img src="images/electrical_schematic.jpg" width="500">
+  <br>
+  <em>My first Arduino project</em>
+</p>
+
 ```c++
 int cactusPos[1][2] = {{100, 100}};
 int speed = 12;
