@@ -17,10 +17,10 @@ In electrical schematic include *breadboard*, *many wires*, *pushbutton*, *ardui
 <table align="center">
   <tr>
     <td align="center">
-      <strong>Wokwi Simulation</strong>
+      <strong>Wokwi Simulation Electrical Schematic</strong>
     </td>
     <td align="center">
-      <strong>Real Circuit</strong>
+      <strong>Real Electrical Schematic</strong>
     </td>
   </tr>
   <tr>
