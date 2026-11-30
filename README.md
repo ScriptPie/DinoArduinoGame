@@ -16,6 +16,9 @@ In electrical schematic include *breadboard*, *many wires*, *pushbutton*, *ardui
   <img src="images/electrical_schematic.jpg" width="350">
   <br>
   <em>The electrical schematic on wokwi.com</em>
+  <img src="images/real_electrical_schematic.jpg" width="350">
+  <br>
+  <em>Real electrical schematic</em>
 </p>
 
 ```c++
